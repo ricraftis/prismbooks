@@ -1,0 +1,9 @@
+# Apps Script deployment config. Never commit: it names a live script project.
+.clasp.json
+.clasp.*.json
+appsscript.json
+
+# Tooling and local noise
+node_modules/
+.DS_Store
+*.log
